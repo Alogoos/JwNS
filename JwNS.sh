@@ -62,7 +62,7 @@ function screen(){
                 fi
 		CRPZ=5
 	else
-		TRPZ=" Waiting for more Blocked Quaries ..."
+		TRPZ=" Waiting for more Blocked Queries ..."
 		CRPZ=1
 	fi
 
